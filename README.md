@@ -50,7 +50,7 @@ Some of the challenges I encountered included:
 - Understanding remembering some arry methods and how to use them.
 - Unserstanding the what if statement
 - Debugging syntax errors such as incorrect brackets, missing semicolons, and misspelled function names.
-- Building the Student Grade Management System and combining multiple JavaScript concepts into one   project.
+
 
 
 

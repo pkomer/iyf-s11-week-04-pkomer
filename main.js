@@ -1,4 +1,24 @@
-// Variables 
+// Variable declarations
+
+let name = "Purity";
+let age = 26;
+const birthYear = 2001;
+
+// typeof operator
+
+console.log(typeof name);   
+console.log(typeof age);  
+console.log(typeof true);
+
+// let vs const
+
+let score = 100;
+score = 150;
+
+const PI = 3.14159;
+console.log(PI);
+
+// Variable Practice Declare variables
 
 let name = "Purity";
 let age = 25;
@@ -25,7 +45,7 @@ let a = 10;
 let b = 3;
 
 console.log(a + b);
-console.log(a -b);
+console.log(a - b);
 console.log(a * b);
 console.log(a / b);
 console.log(a % b);
@@ -35,6 +55,8 @@ console.log(a ** b)
 let count = 0;
 count++;
 count--;
+
+console.log(count);
 
 //  String Operations
 
@@ -65,51 +87,39 @@ console.log(fullName.includeds("Thomas"));
 
 // Comparison & Logical Operators
 
-let a = 7;
-let b = 2;
+let a = 8;
+let b = 3;
 
-console.log(a > b);
-console.log(a < b);
+console.log(8 > 3);
+console.log(8 < 3);  
 
-console.log(7 > 2);    
-console.log(7 < 2);  
+console.log(8 === 3);
 
-let a = 7;
-let b = "7";
+// Loose equality
 
-console.log(a == "b");
+a = 8;
+b = "8";
 
-console.log(7 == "7");
+console.log(8 == "8");
+console.log(8 === "8");
 
-let a = 7;
-let b = 7;
-console.log(7 === 7);  
+// strict equality 
 
+a = 8;
+b = 3;
 
-let a = 7;
-let b = 2;
-console.log(7 !== 2); 
+console.log(8 !== 3); 
 
 
 // Logical
 
-let age = 25;
+let age = 28;
 let hasID = true;
 
 console.log(age >= 18 && hasID);
-
 console.log(true && true); 
-
-let age = 16;
-let hasID = true;
-
-console.log(age >= 18 && hasID);
 console.log(true || false); 
 
-let isLoggedIn = true;
-
-console.log(!isLoggedIn);
-console.log(!true); 
 
 // Challenge: Calculate and display
 
@@ -258,25 +268,27 @@ function getDayName(dayNumber) {
 
     switch (dayNumber) {
 
-        case "0": 
+        case 0: 
             return "Sunday";
-        case "1":
+        case 1:
             return "Monday";
-        case "2":
+        case 2:
             return "Tuesday";
-        case "3":
+        case 3:
             return "Wednesday";
-        case "4":
+        case 4:
             return "Thursday";
-        case "5":
+        case 5:
             return "Friday";
-        case "6":
+        case 6:
             return "Saturday";
     
         default:
             return "Invalid day";
     }
 }
+
+console.log(getDayNumber(5));
 
 // Loops
 
@@ -435,24 +447,19 @@ console.log(calculate(10, "@", 5));
 
 // Creating arrays
 
-const fruits = ["apple", "banana", "orange"];
-     return 2;
-     console.log(fruits[banana]);
+const fruits = ["Mango", "grape", "watermelon"];
+     
+console.log(fruits[0]);    
+console.log(fruits.length); 
 
 const numbers = [1, 2, 3, 4, 5];
-     return 2;
-     console.log(fruits[3]);
+    
+console.log(numbers[3]);
     
 const mixed = ["hello", 42, true, null];
-    console.log(mixed);
     
-// Accessing elements
-
-let fruits = ["apple", "banana", "orange"];
-
-    console.log(fruits[0]); 
+console.log(mixed);
     
-    console.log(fruits.length)
 
 // Modifying arrays
 
@@ -462,9 +469,9 @@ let fruits = ["apple", "banana", "orange"];
   
     fruits.unshift("mango");
       
-    fruits.fruits.pop ("orange");
+    fruits.fruits.pop ();
       
-    fruits.shift ("apple");
+    fruits.shift ();
 
 console.log(fruits);
               
@@ -473,8 +480,8 @@ console.log(fruits);
     // forEach
 const numbers = [1, 2, 3, 4, 5];
 
-numbers.forEach(function(num) {
-    console.log(num * 2);
+numbers.forEach(function(number) {
+    console.log(number * 2);
 });
 
 console.log(number);
@@ -484,7 +491,7 @@ console.log(number);
 
  const numbers = [1, 2, 3, 4, 5];
  
- let doublebNumber = (function (number) {
+ let doublebNumber = (function(number) {
 
     return number * 2;
 
@@ -521,9 +528,9 @@ console.log(firstEven);
 
 const numbers = [1, 2, 3, 4, 5];
 
-let sum = numbers.reduce(total, num)= (function (number){ 
+let sum = numbers.reduce(total, number)= (function (number){ 
 
-     return number (total + num, 0) ;
+     return number (total + number, 0) ;
 
 }); 
 
@@ -582,7 +589,7 @@ const person = {
     
     address: {
 
-        city: "Nairbi",
+        city: "Nairobi",
         country: "Kenya"
     }
 };
@@ -607,7 +614,7 @@ const calculator = {
 
     },
 
-    Subtract(a, b) {
+    subtract(a, b) {
         
         return (a - b);
 
@@ -633,9 +640,9 @@ const scores = {
 
 };
 
-console.log(object.key(scores));
-console.log(object.values(scores));
-console.log(object.entities(scores));
+console.log(Object.keys(scores));
+console.log(Object.values(scores));
+console.log(Object.entities(scores));
  
 
 // Loop through
